@@ -74,7 +74,8 @@ a) Vis at arealet av kalotten er $2\pi R(R - h)$.
 b) Polarsirkelen ligger på $66.6^\circ$ nordlig bredde. Regn jorda som en kule med radius $6371\ \mathrm{km}$. Hvor stort er området nord for polarsirkelen, og hvor stor del av jordoverflaten er det?
 
 ::: {.fasit}
-a) $2\pi R(R - h)$ · b) $2.10\cdot10^{7}\ \mathrm{km^2}$ · b) $4.1\ \%$
+a) $2\pi R(R - h)$ · b) $2.10\cdot10^{7}\ \mathrm{km^2}$ · $4.11\ \%$
+<!-- tillegg: Claude: notasjon (gjeldende siffer, 4.1 → 4.11 %) -->
 :::
 :::
 
